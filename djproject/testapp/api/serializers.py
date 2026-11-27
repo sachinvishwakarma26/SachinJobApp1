@@ -1,5 +1,5 @@
 from rest_framework.serializers import ModelSerializer
-from testapp.models import hydjobs, punejobs, blorejobs, chennaijobs, noidajobs
+from testapp.models import hydjobs, punejobs, blorejobs, chennaijobs, noidajobs, mumbaijobs
 
 
 class HydJobsSerializer(ModelSerializer):
@@ -29,4 +29,10 @@ class ChennaiJobsSerializer(ModelSerializer):
 class NoidaJobSerializer(ModelSerializer):
     class Meta:
         model = noidajobs
+        fields = '__all__'
+
+
+class MumbaiJobsSerializer(ModelSerializer):
+    class Meta:
+        model = mumbaijobs
         fields = '__all__'
